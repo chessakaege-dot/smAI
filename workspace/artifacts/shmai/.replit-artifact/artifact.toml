@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "şmAI - Yapay Zeka Asistanı"
+version = "1.0.0"
+id = "artifacts/shmai"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 18313
+
+[services.development]
+run = "pnpm --filter @workspace/shmai run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/shmai", "run", "build" ]
+publicDir = "artifacts/shmai/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "18313"
+BASE_PATH = "/"

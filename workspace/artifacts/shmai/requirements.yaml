@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For premium smooth animations, sidebar slide-ins, and page transitions"
+  "react-markdown": "To render AI responses beautifully with markdown formatting"
+  "remark-gfm": "To support GitHub flavored markdown (tables, lists) in AI responses"
+  "@tailwindcss/typography": "For the .prose class to style markdown text output elegantly"
+
+images:
+  - path: "artifacts/shmai/public/images/logo-abstract.png"
+    description: "Minimalist abstract geometric logo mark in glowing teal and cyan colors on a transparent dark background, representing an AI brain and conversation"
+    aspect_ratio: "1:1"
+  - path: "artifacts/shmai/public/images/hero-bg.png"
+    description: "A very dark deep sea blue and emerald abstract gradient mesh background with soft glowing light leaks and a premium dark glass aesthetic"
+    aspect_ratio: "16:9"
+
+notes:
+  - Using wouter for routing, supporting deep linking to conversations via /c/:id
+  - Custom hook use-chat-stream implements SSE stream reading using fetch and ReadableStream
+  - Relying on @workspace/api-client-react for generated React Query hooks
